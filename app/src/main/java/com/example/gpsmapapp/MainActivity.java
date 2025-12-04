@@ -1,4 +1,4 @@
-package com.example.simplegpsmapapp;
+package com.example.gpsmapapp;
 
 import android.Manifest;
 import android.content.pm.PackageManager;
